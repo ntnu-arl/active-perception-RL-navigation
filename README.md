@@ -165,6 +165,16 @@ G. Malczyk, M. Kulkarni and K. Alexis, "Reinforcement Learning for Active Percep
 }
 ```
 
+## 📜 License
+This repository is released under the [BSD 3-Clause License](./LICENSE).
+
+The license covers the source code **and** the pretrained model weights distributed in this repository, including:
+- the RL policy checkpoints in [`examples/pre-trained_network`](./examples/pre-trained_network),
+- the depth-image VAE encoder in [`ros_inference/utils/ICRA_vae.pth`](./ros_inference/utils/ICRA_vae.pth) (the same weights are shipped with the [Aerial Gym Simulator](https://github.com/ntnu-arl/aerial_gym_simulator) as `aerial_gym/utils/vae/weights/ICRA_test_set_more_sim_data_kld_beta_3_LD_64_epoch_49.pth`).
+
+All weights were trained by the Autonomous Robots Lab (NTNU); no third-party datasets or additional terms apply to them.
+
+
 ## Contact
 For inquiries, feel free to reach out to the authors:
 - **Grzegorz Malczyk**
