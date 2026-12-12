@@ -1,5 +1,5 @@
 # active-perception-RL-navigation
-This repository contains the source code for the paper: [_**Reinforcement Learning for Active Perception in Autonomous Navigation**_](https://arxiv.org/abs/2602.01266).
+This repository contains the source code for the paper: [_**Reinforcement Learning for Active Perception in Autonomous Navigation**_](https://ieeexplore.ieee.org/abstract/document/11696308?casa_token=trbBnF9qt4UAAAAA:e255PHvAUFpq9_ZZavQ-ym4eWF1eK_fyf7Ja6Wh52CskgRwP7t7qTSrdjmHPJ61Dt5-d4fIqw5NYbw).
 
 A video demonstrating the work is available [here](https://youtu.be/qC_XuFj7prY?si=dYv2pYWLr0_2Zml0).
 
@@ -157,11 +157,13 @@ If you use or reference this work in your research, please cite the following pa
 G. Malczyk, M. Kulkarni and K. Alexis, "Reinforcement Learning for Active Perception in Autonomous Navigation",  	Accepted to the IEEE International Conference on Robotics and Automation (ICRA) 2026
 
 ```bibtex
-@article{malczyk2025reinforcement,
-  title={Reinforcement Learning for Active Perception in Autonomous Navigation},
+@INPROCEEDINGS{malczyk2026reinforcement,
   author={Malczyk, Grzegorz and Kulkarni, Mihir and Alexis, Kostas},
-  journal={arXiv preprint arXiv:2602.01266},
-  year={2026}
+  booktitle={2026 IEEE International Conference on Robotics and Automation (ICRA)}, 
+  title={Reinforcement Learning for Active Perception in Autonomous Navigation}, 
+  year={2026},
+  pages={6287-6294},
+  doi={10.1109/ICRA57385.2026.11696308}
 }
 ```
 
